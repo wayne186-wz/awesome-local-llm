@@ -485,6 +485,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 [Back to Table of Contents](#table-of-contents)
 
+- [AI GPU cost data](https://github.com/wayne186-wz/ai-gpu-cost-data) - GPU rental price snapshots and VRAM sizing tables for local LLMs.
+
 ## Tutorials
 
 ### Models
